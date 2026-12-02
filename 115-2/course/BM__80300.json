@@ -1,0 +1,36 @@
+{
+    "course_id": "BM__80300",
+    "sql_id": "115283428",
+    "course_name": "高等資料庫管理系統",
+    "english_course_name": "否",
+    "credits": "Advanced Database Management System",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "侯佳利"
+    ],
+    "class_time": [
+        {
+            "day": "二",
+            "period": "8"
+        },
+        {
+            "day": "二",
+            "period": "9"
+        },
+        {
+            "day": "二",
+            "period": "10"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115283428",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115283428",
+    "departments": [
+        {
+            "college": "管理學院::COLLEGE OF MANAGEMENT",
+            "department": "企業管理學系::DEPARTMENT OF BUSINESS ADMINISTRATION"
+        }
+    ]
+}

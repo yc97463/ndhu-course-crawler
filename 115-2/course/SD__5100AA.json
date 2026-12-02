@@ -1,0 +1,28 @@
+{
+    "course_id": "SD__5100AA",
+    "sql_id": "115272217",
+    "course_name": "論文研究(一)AA",
+    "english_course_name": "否",
+    "credits": "Thesis Study（Ⅰ）",
+    "teacher": [
+        "2",
+        "2"
+    ],
+    "classroom": [
+        "林子新"
+    ],
+    "class_time": [
+        {
+            "day": "與",
+            "period": "教師另行約定"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115272217",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115272217",
+    "departments": [
+        {
+            "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES",
+            "department": "社會學系::DEPARTMENT OF SOCIOLOGY"
+        }
+    ]
+}

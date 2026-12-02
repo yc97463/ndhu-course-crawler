@@ -1,0 +1,37 @@
+{
+    "course_id": "VAE_51000",
+    "sql_id": "115253016",
+    "course_name": "藝術創作與教學研究",
+    "english_course_name": "否",
+    "credits": "Studio Art and Pedagogy",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "羅美蘭",
+        "徐秀菊"
+    ],
+    "class_time": [
+        {
+            "day": "三",
+            "period": "9"
+        },
+        {
+            "day": "三",
+            "period": "10"
+        },
+        {
+            "day": "三",
+            "period": "11"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115253016",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115253016",
+    "departments": [
+        {
+            "college": "藝術學院::COLLEGE OF THE ARTS",
+            "department": "藝術創意產業學系::DEPARTMENT OF ARTS AND CREATIVE INDUSTRIES"
+        }
+    ]
+}

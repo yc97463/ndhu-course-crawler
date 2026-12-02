@@ -1,0 +1,36 @@
+{
+    "course_id": "EL__50100",
+    "sql_id": "115211425",
+    "course_name": "閱讀教學法研究",
+    "english_course_name": "是",
+    "credits": "Research on Teaching Reading",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "嚴愛群"
+    ],
+    "class_time": [
+        {
+            "day": "五",
+            "period": "4"
+        },
+        {
+            "day": "五",
+            "period": "5"
+        },
+        {
+            "day": "五",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115211425",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115211425",
+    "departments": [
+        {
+            "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES",
+            "department": "英美語文學系::DEPARTMENT OF ENGLISH"
+        }
+    ]
+}

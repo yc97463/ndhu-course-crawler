@@ -1,0 +1,36 @@
+{
+    "course_id": "TRLS20170",
+    "sql_id": "115287177",
+    "course_name": "遊程規劃與設計",
+    "english_course_name": "否",
+    "credits": "Tour Planning and Design",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "陳麗如"
+    ],
+    "class_time": [
+        {
+            "day": "二",
+            "period": "4"
+        },
+        {
+            "day": "二",
+            "period": "5"
+        },
+        {
+            "day": "二",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115287177",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115287177",
+    "departments": [
+        {
+            "college": "管理學院::COLLEGE OF MANAGEMENT",
+            "department": "觀光暨休閒遊憩學系::DEPARTMENT OF TOURISM, RECREATION AND LEISURE STUDIES"
+        }
+    ]
+}

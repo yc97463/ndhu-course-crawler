@@ -1,0 +1,36 @@
+{
+    "course_id": "IB__31100",
+    "sql_id": "115203106",
+    "course_name": "國際金融市場",
+    "english_course_name": "否",
+    "credits": "International Financial Markets",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "林達榮"
+    ],
+    "class_time": [
+        {
+            "day": "三",
+            "period": "4"
+        },
+        {
+            "day": "三",
+            "period": "5"
+        },
+        {
+            "day": "三",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115203106",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115203106",
+    "departments": [
+        {
+            "college": "管理學院::COLLEGE OF MANAGEMENT",
+            "department": "國際企業學系::DEPARTMENT OF INTERNATIONAL BUSINESS"
+        }
+    ]
+}

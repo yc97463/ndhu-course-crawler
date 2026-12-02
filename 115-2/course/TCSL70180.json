@@ -1,0 +1,36 @@
+{
+    "course_id": "TCSL70180",
+    "sql_id": "115204585",
+    "course_name": "人工智慧與華語文學習專題",
+    "english_course_name": "否",
+    "credits": "Topics in Artificial Intelligence and Chinese Language Learning",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "邱凡芸"
+    ],
+    "class_time": [
+        {
+            "day": "一",
+            "period": "4"
+        },
+        {
+            "day": "一",
+            "period": "5"
+        },
+        {
+            "day": "一",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115204585",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115204585",
+    "departments": [
+        {
+            "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES",
+            "department": "人文社會科學學院華語文教學國際博士班::INTERNATIONAL PH.D. PROGRAM OF TEACHING CHINESE AS A SECOND LANGUAGE"
+        }
+    ]
+}

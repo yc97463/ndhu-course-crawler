@@ -1,0 +1,36 @@
+{
+    "course_id": "SOC_10010",
+    "sql_id": "115232663",
+    "course_name": "社會統計(二)",
+    "english_course_name": "否",
+    "credits": "Elementary Statistics (II)",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "莊致嘉"
+    ],
+    "class_time": [
+        {
+            "day": "三",
+            "period": "9"
+        },
+        {
+            "day": "三",
+            "period": "10"
+        },
+        {
+            "day": "三",
+            "period": "11"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115232663",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115232663",
+    "departments": [
+        {
+            "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES",
+            "department": "社會學系::DEPARTMENT OF SOCIOLOGY"
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "course_id": "CSIE1050AA",
+    "sql_id": "115213304",
+    "course_name": "程式設計(二)AA",
+    "english_course_name": "否",
+    "credits": "Introduction to Computer Programming (II)",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "周世杰"
+    ],
+    "class_time": [
+        {
+            "day": "一",
+            "period": "9"
+        },
+        {
+            "day": "一",
+            "period": "10"
+        },
+        {
+            "day": "一",
+            "period": "11"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115213304",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115213304",
+    "departments": [
+        {
+            "college": "理工學院::COLLEGE OF SCIENCE AND ENGINEERING",
+            "department": "資訊工程學系::DEPARTMENT OF COMPUTER SCIENCE AND INFORMATION ENGINEERING"
+        }
+    ]
+}

@@ -1,0 +1,38 @@
+{
+    "course_id": "ERC_54960",
+    "sql_id": "115291543",
+    "course_name": "原住民族理論",
+    "english_course_name": "否",
+    "credits": "Indigenous Theories",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "Sifo Lakaw",
+        "藍姆路‧卡造",
+        "林明 Wagi Payan"
+    ],
+    "class_time": [
+        {
+            "day": "三",
+            "period": "9"
+        },
+        {
+            "day": "三",
+            "period": "10"
+        },
+        {
+            "day": "三",
+            "period": "11"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115291543",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115291543",
+    "departments": [
+        {
+            "college": "原住民民族學院::COLLEGE OF INDIGENOUS STUDIES",
+            "department": "族群關係與文化學系::DEPARTMENT OF ETHNIC RELATIONS AND CULTURES"
+        }
+    ]
+}

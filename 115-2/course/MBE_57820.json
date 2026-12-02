@@ -1,0 +1,36 @@
+{
+    "course_id": "MBE_57820",
+    "sql_id": "115225267",
+    "course_name": "海洋生物博物館進階研習",
+    "english_course_name": "否",
+    "credits": "Museum Workshop for Marine Biology",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "李世緯"
+    ],
+    "class_time": [
+        {
+            "day": "五",
+            "period": "8"
+        },
+        {
+            "day": "五",
+            "period": "9"
+        },
+        {
+            "day": "五",
+            "period": "10"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115225267",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115225267",
+    "departments": [
+        {
+            "college": "環境暨海洋學院::COLLEGE OF ENVIRONMENTAL STUDIES AND OCEANOGRAPHY",
+            "department": "海洋生物研究所::GRADUATE INSTITUTE OF MARINE BIOLOGY"
+        }
+    ]
+}

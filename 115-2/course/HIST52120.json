@@ -1,0 +1,36 @@
+{
+    "course_id": "HIST52120",
+    "sql_id": "115256681",
+    "course_name": "歷史記憶研究專題",
+    "english_course_name": "否",
+    "credits": "Seminar in Historical Memory Studies",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "潘宗億"
+    ],
+    "class_time": [
+        {
+            "day": "三",
+            "period": "4"
+        },
+        {
+            "day": "三",
+            "period": "5"
+        },
+        {
+            "day": "三",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115256681",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115256681",
+    "departments": [
+        {
+            "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES",
+            "department": "歷史學系::DEPARTMENT OF HISTORY"
+        }
+    ]
+}

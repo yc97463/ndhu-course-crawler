@@ -1,0 +1,36 @@
+{
+    "course_id": "FIN_40780",
+    "sql_id": "115251860",
+    "course_name": "金融實務講座",
+    "english_course_name": "否",
+    "credits": "Financial Practice Seminar",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "呂進瑞"
+    ],
+    "class_time": [
+        {
+            "day": "二",
+            "period": "9"
+        },
+        {
+            "day": "二",
+            "period": "10"
+        },
+        {
+            "day": "二",
+            "period": "11"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115251860",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115251860",
+    "departments": [
+        {
+            "college": "管理學院::COLLEGE OF MANAGEMENT",
+            "department": "財務金融學系::DEPARTMENT OF FINANCE"
+        }
+    ]
+}

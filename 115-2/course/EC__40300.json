@@ -1,0 +1,36 @@
+{
+    "course_id": "EC__40300",
+    "sql_id": "115291497",
+    "course_name": "國際貿易理論與政策",
+    "english_course_name": "否",
+    "credits": "International Trade Theory and Policy",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "李娓瑋"
+    ],
+    "class_time": [
+        {
+            "day": "三",
+            "period": "4"
+        },
+        {
+            "day": "三",
+            "period": "5"
+        },
+        {
+            "day": "三",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115291497",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115291497",
+    "departments": [
+        {
+            "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES",
+            "department": "經濟學系::DEPARTMENT OF ECONOMICS"
+        }
+    ]
+}

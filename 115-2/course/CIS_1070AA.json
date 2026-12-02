@@ -1,0 +1,36 @@
+{
+    "course_id": "CIS_1070AA",
+    "sql_id": "115251741",
+    "course_name": "世界原住民族通論AA",
+    "english_course_name": "否",
+    "credits": "Introduction to the Indigenous Peoples of the World",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "謝若蘭"
+    ],
+    "class_time": [
+        {
+            "day": "二",
+            "period": "4"
+        },
+        {
+            "day": "二",
+            "period": "5"
+        },
+        {
+            "day": "二",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115251741",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115251741",
+    "departments": [
+        {
+            "college": "原住民民族學院::COLLEGE OF INDIGENOUS STUDIES",
+            "department": "原住民民族學院學士班::BACHELOR"
+        }
+    ]
+}

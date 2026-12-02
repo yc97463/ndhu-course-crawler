@@ -1,0 +1,28 @@
+{
+    "course_id": "SPA_5170AB",
+    "sql_id": "115228786",
+    "course_name": "論文研究(二)AB",
+    "english_course_name": "否",
+    "credits": "Thesis Study（Ⅱ）",
+    "teacher": [
+        "2",
+        "2"
+    ],
+    "classroom": [
+        "林子新"
+    ],
+    "class_time": [
+        {
+            "day": "與",
+            "period": "教師另行約定"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115228786",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115228786",
+    "departments": [
+        {
+            "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES",
+            "department": "社會學系::DEPARTMENT OF SOCIOLOGY"
+        }
+    ]
+}

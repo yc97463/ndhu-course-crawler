@@ -1,0 +1,36 @@
+{
+    "course_id": "SILI20100",
+    "sql_id": "115276049",
+    "course_name": "現代華文小說選讀與習作",
+    "english_course_name": "否",
+    "credits": "The Study and Practice in Modern Sinophone Fiction",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "馬翊航"
+    ],
+    "class_time": [
+        {
+            "day": "一",
+            "period": "9"
+        },
+        {
+            "day": "一",
+            "period": "10"
+        },
+        {
+            "day": "一",
+            "period": "11"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115276049",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115276049",
+    "departments": [
+        {
+            "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES",
+            "department": "華文文學與創作學系::DEPARTMENT OF SINOPHONE LITERATURES AND CREATIVE WRITING"
+        }
+    ]
+}

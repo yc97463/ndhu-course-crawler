@@ -1,0 +1,36 @@
+{
+    "course_id": "AD__1110AA",
+    "sql_id": "115233817",
+    "course_name": "電腦輔助繪圖AA",
+    "english_course_name": "否",
+    "credits": "Computer Aided Drawing",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "黃成永"
+    ],
+    "class_time": [
+        {
+            "day": "三",
+            "period": "4"
+        },
+        {
+            "day": "三",
+            "period": "5"
+        },
+        {
+            "day": "三",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115233817",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115233817",
+    "departments": [
+        {
+            "college": "藝術學院::COLLEGE OF THE ARTS",
+            "department": "藝術與設計學系::DEPARTMENT OF ARTS AND DESIGN"
+        }
+    ]
+}

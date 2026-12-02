@@ -1,0 +1,36 @@
+{
+    "course_id": "NRES54100",
+    "sql_id": "115280419",
+    "course_name": "環境教育專題",
+    "english_course_name": "否",
+    "credits": "Special Topics on Environmental Education",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "許世璋"
+    ],
+    "class_time": [
+        {
+            "day": "二",
+            "period": "1"
+        },
+        {
+            "day": "二",
+            "period": "2"
+        },
+        {
+            "day": "二",
+            "period": "3"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115280419",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115280419",
+    "departments": [
+        {
+            "college": "環境暨海洋學院::COLLEGE OF ENVIRONMENTAL STUDIES AND OCEANOGRAPHY",
+            "department": "自然資源與環境學系::DEPARTMENT OF NATURAL RESOURCES AND ENVIRONMENTAL STUDIES"
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "course_id": "SILI10500",
+    "sql_id": "115256060",
+    "course_name": "文學概論",
+    "english_course_name": "否",
+    "credits": "Introduction to Literature",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "許又方"
+    ],
+    "class_time": [
+        {
+            "day": "一",
+            "period": "4"
+        },
+        {
+            "day": "一",
+            "period": "5"
+        },
+        {
+            "day": "一",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115256060",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115256060",
+    "departments": [
+        {
+            "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES",
+            "department": "華文文學與創作學系::DEPARTMENT OF SINOPHONE LITERATURES AND CREATIVE WRITING"
+        }
+    ]
+}

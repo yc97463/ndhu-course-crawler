@@ -1,0 +1,44 @@
+{
+    "course_id": "CLC_B012AA",
+    "sql_id": "115293631",
+    "course_name": "實用華語(一)AA",
+    "english_course_name": "是",
+    "credits": "Mandarin Chinese Practical (Level 1)",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "待聘"
+    ],
+    "class_time": [
+        {
+            "day": "五",
+            "period": "4"
+        },
+        {
+            "day": "五",
+            "period": "5"
+        },
+        {
+            "day": "五",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115293631",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115293631",
+    "departments": [
+        {
+            "college": "洄瀾學院::COLLEGE OF HUILAN",
+            "department": "華語文中心::CHINESE LANGUAGE CENTER"
+        },
+        {
+            "college": "校核心課程::University Core Curriculum",
+            "department": "校核心課程::University Core Curriculum"
+        },
+        {
+            "college": "校核心課程::University Core Curriculum",
+            "department": "中文課程::Chinese courses"
+        }
+    ]
+}

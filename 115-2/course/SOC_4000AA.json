@@ -1,0 +1,36 @@
+{
+    "course_id": "SOC_4000AA",
+    "sql_id": "115281186",
+    "course_name": "社會實踐方案AA",
+    "english_course_name": "否",
+    "credits": "Program of Social Practices",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "陳素梅"
+    ],
+    "class_time": [
+        {
+            "day": "二",
+            "period": "3"
+        },
+        {
+            "day": "二",
+            "period": "8"
+        },
+        {
+            "day": "三",
+            "period": "3"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115281186",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115281186",
+    "departments": [
+        {
+            "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES",
+            "department": "社會學系::DEPARTMENT OF SOCIOLOGY"
+        }
+    ]
+}

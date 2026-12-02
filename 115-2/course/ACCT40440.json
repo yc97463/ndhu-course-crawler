@@ -1,0 +1,29 @@
+{
+    "course_id": "ACCT40440",
+    "sql_id": "115230538",
+    "course_name": "會計師事務所實習",
+    "english_course_name": "否",
+    "credits": "Audit Internship",
+    "teacher": [
+        "3",
+        "0:6"
+    ],
+    "classroom": [
+        "王肇蘭",
+        "陳家慧"
+    ],
+    "class_time": [
+        {
+            "day": "寒",
+            "period": "假上課"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115230538",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115230538",
+    "departments": [
+        {
+            "college": "管理學院::COLLEGE OF MANAGEMENT",
+            "department": "會計學系::DEPARTMENT OF ACCOUNTING"
+        }
+    ]
+}

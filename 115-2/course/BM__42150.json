@@ -1,0 +1,36 @@
+{
+    "course_id": "BM__42150",
+    "sql_id": "115294632",
+    "course_name": "倉儲規劃與營運系統",
+    "english_course_name": "否",
+    "credits": "Warehouse Planning and Operations Systems",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "陳怡君"
+    ],
+    "class_time": [
+        {
+            "day": "二",
+            "period": "9"
+        },
+        {
+            "day": "二",
+            "period": "10"
+        },
+        {
+            "day": "二",
+            "period": "11"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115294632",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115294632",
+    "departments": [
+        {
+            "college": "管理學院::COLLEGE OF MANAGEMENT",
+            "department": "企業管理學系::DEPARTMENT OF BUSINESS ADMINISTRATION"
+        }
+    ]
+}

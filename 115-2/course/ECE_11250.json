@@ -1,0 +1,36 @@
+{
+    "course_id": "ECE_11250",
+    "sql_id": "115275914",
+    "course_name": "幼兒健康與安全",
+    "english_course_name": "否",
+    "credits": "Health and Safety for Young Children",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "林建亨"
+    ],
+    "class_time": [
+        {
+            "day": "四",
+            "period": "3"
+        },
+        {
+            "day": "四",
+            "period": "4"
+        },
+        {
+            "day": "四",
+            "period": "5"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115275914",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115275914",
+    "departments": [
+        {
+            "college": "花師教育學院::HUA-SHIH COLLEGE OF EDUCATION",
+            "department": "幼兒教育學系::DEPARTMENT OF EARLY CHILDHOOD EDUCATION"
+        }
+    ]
+}

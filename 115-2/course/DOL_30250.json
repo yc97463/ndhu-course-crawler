@@ -1,0 +1,36 @@
+{
+    "course_id": "DOL_30250",
+    "sql_id": "115271526",
+    "course_name": "刑事訴訟法二",
+    "english_course_name": "否",
+    "credits": "Criminal Procedure Law II",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "林俊儒"
+    ],
+    "class_time": [
+        {
+            "day": "四",
+            "period": "4"
+        },
+        {
+            "day": "四",
+            "period": "5"
+        },
+        {
+            "day": "四",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115271526",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115271526",
+    "departments": [
+        {
+            "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES",
+            "department": "法律學系::DEPARTMENT OF LAW"
+        }
+    ]
+}

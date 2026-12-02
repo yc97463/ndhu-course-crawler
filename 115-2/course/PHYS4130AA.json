@@ -1,0 +1,36 @@
+{
+    "course_id": "PHYS4130AA",
+    "sql_id": "115214955",
+    "course_name": "固態物理導論AA",
+    "english_course_name": "否",
+    "credits": "Introduction to Solid State Physics",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "黃玉林"
+    ],
+    "class_time": [
+        {
+            "day": "三",
+            "period": "9"
+        },
+        {
+            "day": "三",
+            "period": "10"
+        },
+        {
+            "day": "三",
+            "period": "11"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115214955",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115214955",
+    "departments": [
+        {
+            "college": "理工學院::COLLEGE OF SCIENCE AND ENGINEERING",
+            "department": "物理學系::DEPARTMENT OF PHYSICS"
+        }
+    ]
+}

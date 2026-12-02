@@ -1,0 +1,36 @@
+{
+    "course_id": "SD__51500",
+    "sql_id": "115236805",
+    "course_name": "量化研究",
+    "english_course_name": "否",
+    "credits": "Quantitative Research",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "呂傑華"
+    ],
+    "class_time": [
+        {
+            "day": "一",
+            "period": "4"
+        },
+        {
+            "day": "一",
+            "period": "5"
+        },
+        {
+            "day": "一",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115236805",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115236805",
+    "departments": [
+        {
+            "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES",
+            "department": "社會學系::DEPARTMENT OF SOCIOLOGY"
+        }
+    ]
+}

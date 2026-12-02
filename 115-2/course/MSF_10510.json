@@ -1,0 +1,28 @@
+{
+    "course_id": "MSF_10510",
+    "sql_id": "115237884",
+    "course_name": "企業實習",
+    "english_course_name": "是",
+    "credits": "Internship Program",
+    "teacher": [
+        "3",
+        "0:6"
+    ],
+    "classroom": [
+        "陳膺郁"
+    ],
+    "class_time": [
+        {
+            "day": "寒",
+            "period": "假上課"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115237884",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115237884",
+    "departments": [
+        {
+            "college": "管理學院::COLLEGE OF MANAGEMENT",
+            "department": "管理學院管理科學與財金國際學士學位學程::BACHELOR PROGRAM OF MANAGEMENT SCIENCE AND FINANCE (INTERNATIONAL PROGRAM)"
+        }
+    ]
+}

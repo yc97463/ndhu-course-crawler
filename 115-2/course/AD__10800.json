@@ -1,0 +1,36 @@
+{
+    "course_id": "AD__10800",
+    "sql_id": "115205341",
+    "course_name": "設計史",
+    "english_course_name": "否",
+    "credits": "History of Design",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "黃成永"
+    ],
+    "class_time": [
+        {
+            "day": "五",
+            "period": "4"
+        },
+        {
+            "day": "五",
+            "period": "5"
+        },
+        {
+            "day": "五",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115205341",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115205341",
+    "departments": [
+        {
+            "college": "藝術學院::COLLEGE OF THE ARTS",
+            "department": "藝術與設計學系::DEPARTMENT OF ARTS AND DESIGN"
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "course_id": "IPA_10700",
+    "sql_id": "115279635",
+    "course_name": "原住民族藝術創作初階(二)",
+    "english_course_name": "否",
+    "credits": "Fundamental Indigenous Artistic Creation II",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "東冬‧候溫"
+    ],
+    "class_time": [
+        {
+            "day": "二",
+            "period": "10"
+        },
+        {
+            "day": "二",
+            "period": "11"
+        },
+        {
+            "day": "二",
+            "period": "12"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115279635",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115279635",
+    "departments": [
+        {
+            "college": "原住民民族學院::COLLEGE OF INDIGENOUS STUDIES",
+            "department": "原住民族樂舞與藝術學士學位學程::UNDERGRADUATE PROGRAM OF INDIGENOUS PERFORMANCE AND ARTS"
+        }
+    ]
+}
