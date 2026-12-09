@@ -24799,6 +24799,22 @@
         "offering_department": "英美語文學系::DEPARTMENT OF ENGLISH",
         "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES"
     },
+    "EL__5080AD": {
+        "campus": "壽豐校區",
+        "department": "碩士",
+        "course_id": "EL__5080AD",
+        "sql_id": "115286617",
+        "course_name": "論文研究（二）AD",
+        "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115286617",
+        "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115286617",
+        "class_time": "/五1/五2",
+        "english_course_name": "否",
+        "credits": "Independent Study II",
+        "teacher": "2/2",
+        "classroom": "/林澄億",
+        "offering_department": "英美語文學系::DEPARTMENT OF ENGLISH",
+        "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES"
+    },
     "EL__5110AA": {
         "campus": "壽豐校區",
         "department": "碩士",
@@ -30455,7 +30471,7 @@
         "course_name": "社會實踐方案AA",
         "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115281186",
         "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115281186",
-        "class_time": "/二3/二8/三3",
+        "class_time": "/一8/二8/四8",
         "english_course_name": "否",
         "credits": "Program of Social Practices",
         "teacher": "3/3",
@@ -52827,7 +52843,7 @@
         "english_course_name": "否",
         "credits": "Curriculum Development and Design",
         "teacher": "2/2",
-        "classroom": "/劉佩雲",
+        "classroom": "/王錦慧",
         "offering_department": "中等教育::EDUCATION PROGRAM FOR SECONDARY TEACHER EDUCATION",
         "college": "師資培育中心::CENTER FOR TEACHER EDUCATION"
     },
