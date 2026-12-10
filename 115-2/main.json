@@ -9803,7 +9803,7 @@
         "english_course_name": "否",
         "credits": "Chinese Language Ability and Education",
         "teacher": "3/3",
-        "classroom": "/待聘",
+        "classroom": "/黃慧文",
         "offering_department": "中文課程::Chinese courses",
         "college": "校核心課程::University Core Curriculum"
     },
@@ -13463,7 +13463,7 @@
         "course_name": "經濟學原理-總體篇AB",
         "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115293745",
         "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115293745",
-        "class_time": "/四9/四10/四11",
+        "class_time": "/四8/四9/四10",
         "english_course_name": "否",
         "credits": "Principle of Economics-Macro Part",
         "teacher": "3/3",
@@ -13920,7 +13920,7 @@
         "college": "管理學院::COLLEGE OF MANAGEMENT"
     },
     "MSF_10020": {
-        "campus": "其它",
+        "campus": "壽豐校區",
         "department": "學一",
         "course_id": "MSF_10020",
         "sql_id": "115295546",
@@ -14256,7 +14256,7 @@
         "college": "管理學院::COLLEGE OF MANAGEMENT"
     },
     "ACIM10110": {
-        "campus": "其它",
+        "campus": "壽豐校區",
         "department": "學一",
         "course_id": "ACIM10110",
         "sql_id": "115203756",
@@ -14448,7 +14448,7 @@
         "college": "管理學院::COLLEGE OF MANAGEMENT"
     },
     "DMSI10090": {
-        "campus": "其它",
+        "campus": "壽豐校區",
         "department": "學一",
         "course_id": "DMSI10090",
         "sql_id": "115235443",
@@ -19167,6 +19167,22 @@
         "offering_department": "會計學系::DEPARTMENT OF ACCOUNTING",
         "college": "管理學院::COLLEGE OF MANAGEMENT"
     },
+    "ACCT20400": {
+        "campus": "壽豐校區",
+        "department": "學二",
+        "course_id": "ACCT20400",
+        "sql_id": "115272138",
+        "course_name": "統計學(二)",
+        "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115272138",
+        "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115272138",
+        "class_time": "/四9/四10/四11",
+        "english_course_name": "否",
+        "credits": "Statistics（II）",
+        "teacher": "3/3",
+        "classroom": "/江志卿",
+        "offering_department": "會計學系::DEPARTMENT OF ACCOUNTING",
+        "college": "管理學院::COLLEGE OF MANAGEMENT"
+    },
     "ACCT30000": {
         "campus": "壽豐校區",
         "department": "學二",
@@ -19276,22 +19292,6 @@
         "credits": "Auditing (I)",
         "teacher": "3/3",
         "classroom": "/高茂峰",
-        "offering_department": "會計學系::DEPARTMENT OF ACCOUNTING",
-        "college": "管理學院::COLLEGE OF MANAGEMENT"
-    },
-    "ACCT20400": {
-        "campus": "壽豐校區",
-        "department": "學四",
-        "course_id": "ACCT20400",
-        "sql_id": "115272138",
-        "course_name": "統計學(二)",
-        "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115272138",
-        "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115272138",
-        "class_time": "/四9/四10/四11",
-        "english_course_name": "否",
-        "credits": "Statistics（II）",
-        "teacher": "3/3",
-        "classroom": "/江志卿",
         "offering_department": "會計學系::DEPARTMENT OF ACCOUNTING",
         "college": "管理學院::COLLEGE OF MANAGEMENT"
     },
@@ -31215,6 +31215,22 @@
         "offering_department": "公共行政學系::DEPARTMENT OF PUBLIC ADMINISTRATION",
         "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES"
     },
+    "PUAD6029AJ": {
+        "campus": "其它",
+        "department": "碩專",
+        "course_id": "PUAD6029AJ",
+        "sql_id": "115257524",
+        "course_name": "專題研究（二）AJ",
+        "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115257524",
+        "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115257524",
+        "class_time": "/與教師另行約定",
+        "english_course_name": "否",
+        "credits": "Special-Topic Lecture Series（II）",
+        "teacher": "2/2",
+        "classroom": "/王鴻濬",
+        "offering_department": "公共行政學系::DEPARTMENT OF PUBLIC ADMINISTRATION",
+        "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES"
+    },
     "PUAD5450Z": {
         "campus": "壽豐校區",
         "department": "碩專",
@@ -33291,7 +33307,7 @@
         "english_course_name": "是",
         "credits": "seminar",
         "teacher": "2/2",
-        "classroom": "/戴興盛/林祥偉",
+        "classroom": "/戴興盛",
         "offering_department": "自然資源與環境學系::DEPARTMENT OF NATURAL RESOURCES AND ENVIRONMENTAL STUDIES",
         "college": "環境暨海洋學院::COLLEGE OF ENVIRONMENTAL STUDIES AND OCEANOGRAPHY"
     },
@@ -33387,7 +33403,7 @@
         "english_course_name": "是",
         "credits": "seminar",
         "teacher": "2/2",
-        "classroom": "/洪耀明",
+        "classroom": "/洪耀明/林祥偉",
         "offering_department": "自然資源與環境學系::DEPARTMENT OF NATURAL RESOURCES AND ENVIRONMENTAL STUDIES",
         "college": "環境暨海洋學院::COLLEGE OF ENVIRONMENTAL STUDIES AND OCEANOGRAPHY"
     },
@@ -38811,7 +38827,7 @@
         "english_course_name": "否",
         "credits": "Theory and Practice of Teaching Principles of Instruction",
         "teacher": "2/2",
-        "classroom": "/待聘",
+        "classroom": "/周子宇(待聘)",
         "offering_department": "體育與運動科學系::DEPARTMENT OF PHYSICAL EDUCATION AND KINESIOLOGY",
         "college": "花師教育學院::HUA-SHIH COLLEGE OF EDUCATION"
     },
@@ -38843,7 +38859,7 @@
         "english_course_name": "否",
         "credits": "Teaching Materials Methods of Mathematics in Elementary School",
         "teacher": "2/2",
-        "classroom": "/待聘",
+        "classroom": "/丁嘉琦",
         "offering_department": "體育與運動科學系::DEPARTMENT OF PHYSICAL EDUCATION AND KINESIOLOGY",
         "college": "花師教育學院::HUA-SHIH COLLEGE OF EDUCATION"
     },
@@ -38859,7 +38875,7 @@
         "english_course_name": "否",
         "credits": "Teaching Materials Methods of Mathematics in Elementary School",
         "teacher": "2/2",
-        "classroom": "/待聘",
+        "classroom": "/連安青(待聘)",
         "offering_department": "教育與潛能開發學系::DEPARTMENT OF EDUCATION AND HUMAN POTENTIALS DEVELOPMENT",
         "college": "花師教育學院::HUA-SHIH COLLEGE OF EDUCATION"
     },
@@ -38875,7 +38891,7 @@
         "english_course_name": "否",
         "credits": "Teaching Materials Methods of Mathematics in Elementary School",
         "teacher": "2/2",
-        "classroom": "/待聘",
+        "classroom": "/連安青(待聘)",
         "offering_department": "教育行政與管理學系::DEPARTMENT OF EDUCATIONAL ADMINISTRATION AND MANAGEMENT",
         "college": "花師教育學院::HUA-SHIH COLLEGE OF EDUCATION"
     },
@@ -38955,7 +38971,7 @@
         "english_course_name": "否",
         "credits": "Theory and Practice of Teaching Principles of Instruction",
         "teacher": "2/2",
-        "classroom": "/待聘",
+        "classroom": "/周子宇(待聘)",
         "offering_department": "體育與運動科學系::DEPARTMENT OF PHYSICAL EDUCATION AND KINESIOLOGY",
         "college": "花師教育學院::HUA-SHIH COLLEGE OF EDUCATION"
     },
@@ -49783,7 +49799,7 @@
         "course_name": "全球在地多元實踐",
         "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115275215",
         "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115275215",
-        "class_time": "/一1/一2/一3",
+        "class_time": "/三1/四1/五1",
         "english_course_name": "否",
         "credits": "Glocal Multicultural Praxis",
         "teacher": "3/3",
@@ -52603,7 +52619,7 @@
         "english_course_name": "否",
         "credits": "Educational Practicum for Elementary School",
         "teacher": "5/5",
-        "classroom": "/待聘",
+        "classroom": "/潘文富/張威克/鮑明鈞/吳惠貞/張慧娟/郭書蓁/黃詩婷/陳鳳姿/翁世強/孫承偉",
         "offering_department": "小學教育::EDUCATION PROGRAM FOR ELEMENTARY TEACHER EDUCATION",
         "college": "師資培育中心::CENTER FOR TEACHER EDUCATION"
     },
@@ -52619,7 +52635,7 @@
         "english_course_name": "否",
         "credits": "Educational Practicum for Elementary School",
         "teacher": "5/5",
-        "classroom": "/待聘",
+        "classroom": "/潘文富/張威克/鮑明鈞/吳惠貞/張慧娟/郭書蓁/黃詩婷/陳鳳姿/翁世強/孫承偉",
         "offering_department": "小學教育::EDUCATION PROGRAM FOR ELEMENTARY TEACHER EDUCATION",
         "college": "師資培育中心::CENTER FOR TEACHER EDUCATION"
     },
@@ -52631,7 +52647,7 @@
         "course_name": "特殊教育導論",
         "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115259578",
         "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115259578",
-        "class_time": "/四13/四14/四15",
+        "class_time": "/一13/一14/一15",
         "english_course_name": "否",
         "credits": "Introduction to Special Education",
         "teacher": "3/3",
@@ -52667,7 +52683,7 @@
         "english_course_name": "否",
         "credits": "Teaching Materials and Methods of Mathematics in the Elementary School",
         "teacher": "2/2",
-        "classroom": "/待聘",
+        "classroom": "/丁嘉琦",
         "offering_department": "小學教育::EDUCATION PROGRAM FOR ELEMENTARY TEACHER EDUCATION",
         "college": "師資培育中心::CENTER FOR TEACHER EDUCATION"
     },
@@ -53239,7 +53255,7 @@
         "course_name": "學前特殊教育教學實習",
         "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115248951",
         "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115248951",
-        "class_time": "/四3/四4/四5/四6",
+        "class_time": "/三3/三4/三5/三6",
         "english_course_name": "否",
         "credits": "Practicum in Early Childhood Special Education",
         "teacher": "4/4",
