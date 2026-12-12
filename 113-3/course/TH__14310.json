@@ -1,11 +1,12 @@
 {
-    "course_id": "TH__12100",
-    "sql_id": "114346799",
-    "course_name": "健康與體育",
-    "english_course_name": "Health and Physical Education",
+    "course_id": "TH__14310",
+    "sql_id": "113394722",
+    "course_name": "生涯規劃與職業教育訓練",
+    "english_course_name": "Career Planning and Vocational Education/Training",
     "credits": "2/2",
     "teacher": [
-        "張木山"
+        "范熾文",
+        "呂善成"
     ],
     "classroom": [
         "教育學院B117",
@@ -15,24 +16,24 @@
     ],
     "class_time": [
         {
-            "day": "三",
+            "day": "四",
             "period": "8"
         },
         {
-            "day": "三",
+            "day": "四",
             "period": "9"
         },
         {
-            "day": "三",
+            "day": "四",
             "period": "10"
         },
         {
-            "day": "三",
+            "day": "四",
             "period": "11"
         }
     ],
-    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=114346799",
-    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=114346799",
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=113394722",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=113394722",
     "departments": [
         {
             "college": "師資培育中心::CENTER FOR TEACHER EDUCATION",

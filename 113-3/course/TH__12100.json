@@ -1,11 +1,11 @@
 {
-    "course_id": "TH__14200",
-    "sql_id": "114301197",
-    "course_name": "學習評量",
-    "english_course_name": "Learning Assessment",
+    "course_id": "TH__12100",
+    "sql_id": "113393611",
+    "course_name": "健康與體育",
+    "english_course_name": "Health and Physical Education",
     "credits": "2/2",
     "teacher": [
-        "林俊瑩"
+        "張木山"
     ],
     "classroom": [
         "教育學院B117",
@@ -15,24 +15,24 @@
     ],
     "class_time": [
         {
-            "day": "二",
+            "day": "三",
             "period": "8"
         },
         {
-            "day": "二",
+            "day": "三",
             "period": "9"
         },
         {
-            "day": "二",
+            "day": "三",
             "period": "10"
         },
         {
-            "day": "二",
+            "day": "三",
             "period": "11"
         }
     ],
-    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=114301197",
-    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=114301197",
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=113393611",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=113393611",
     "departments": [
         {
             "college": "師資培育中心::CENTER FOR TEACHER EDUCATION",

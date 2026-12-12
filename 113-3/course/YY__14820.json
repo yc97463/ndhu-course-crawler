@@ -1,9 +1,9 @@
 {
     "course_id": "YY__14820",
-    "sql_id": "114378035",
+    "sql_id": "113318407",
     "course_name": "體育(三)_帆船",
     "english_course_name": "Physical Education (III): Sailing",
-    "credits": "1/1",
+    "credits": "1/2",
     "teacher": [
         "陳孝夫"
     ],
@@ -71,8 +71,8 @@
             "period": "6"
         }
     ],
-    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=114378035",
-    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=114378035",
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=113318407",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=113318407",
     "departments": [
         {
             "college": "洄瀾學院::COLLEGE OF HUILAN",
