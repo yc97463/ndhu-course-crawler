@@ -25,6 +25,10 @@
     "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=102179635",
     "departments": [
         {
+            "college": "管理學院::COLLEGE OF MANAGEMENT",
+            "department": "管理學院管理科學與財金國際學士學位學程::BACHELOR PROGRAM OF MANAGEMENT SCIENCE AND FINANCE (INTERNATIONAL PROGRAM)"
+        },
+        {
             "college": "通識教育中心::GENERAL EDUCATION CENTER",
             "department": "通識教育中心學士班::BACHELOR"
         }

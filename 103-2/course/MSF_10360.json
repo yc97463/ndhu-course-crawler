@@ -27,6 +27,10 @@
     "departments": [
         {
             "college": "管理學院::COLLEGE OF MANAGEMENT",
+            "department": "管理學院管理科學與財金國際學士學位學程::BACHELOR PROGRAM OF MANAGEMENT SCIENCE AND FINANCE (INTERNATIONAL PROGRAM)"
+        },
+        {
+            "college": "管理學院::COLLEGE OF MANAGEMENT",
             "department": "企業管理學系::DEPARTMENT OF BUSINESS ADMINISTRATION"
         }
     ]
