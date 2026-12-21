@@ -14,27 +14,27 @@
     "class_time": [
         {
             "day": "一",
+            "period": "2"
+        },
+        {
+            "day": "一",
+            "period": "3"
+        },
+        {
+            "day": "一",
+            "period": "4"
+        },
+        {
+            "day": "一",
+            "period": "5"
+        },
+        {
+            "day": "一",
+            "period": "6"
+        },
+        {
+            "day": "一",
             "period": "7"
-        },
-        {
-            "day": "一",
-            "period": "8"
-        },
-        {
-            "day": "一",
-            "period": "9"
-        },
-        {
-            "day": "一",
-            "period": "10"
-        },
-        {
-            "day": "一",
-            "period": "11"
-        },
-        {
-            "day": "一",
-            "period": "12"
         }
     ],
     "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115276528",
