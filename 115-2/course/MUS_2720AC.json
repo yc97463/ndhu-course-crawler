@@ -1,0 +1,28 @@
+{
+    "course_id": "MUS_2720AC",
+    "sql_id": "115238533",
+    "course_name": "鋼琴（主修）（4）AC",
+    "english_course_name": "否",
+    "credits": "Piano（Major）（Ⅳ）",
+    "teacher": [
+        "1",
+        "1"
+    ],
+    "classroom": [
+        "于汶蕙"
+    ],
+    "class_time": [
+        {
+            "day": "二",
+            "period": "1"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115238533",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115238533",
+    "departments": [
+        {
+            "college": "藝術學院::COLLEGE OF THE ARTS",
+            "department": "音樂學系::DEPARTMENT OF MUSIC"
+        }
+    ]
+}

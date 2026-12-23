@@ -1,0 +1,38 @@
+{
+    "course_id": "BM__D0160",
+    "sql_id": "115245676",
+    "course_name": "供應鏈與運籌管理專題(I)",
+    "english_course_name": "是",
+    "credits": "Special Topics in Supply Chains and Logistics management I",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "馬綱廷",
+        "陳正杰",
+        "陳怡君"
+    ],
+    "class_time": [
+        {
+            "day": "四",
+            "period": "4"
+        },
+        {
+            "day": "四",
+            "period": "5"
+        },
+        {
+            "day": "四",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115245676",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115245676",
+    "departments": [
+        {
+            "college": "管理學院::COLLEGE OF MANAGEMENT",
+            "department": "企業管理學系::DEPARTMENT OF BUSINESS ADMINISTRATION"
+        }
+    ]
+}

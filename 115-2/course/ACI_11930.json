@@ -1,0 +1,36 @@
+{
+    "course_id": "ACI_11930",
+    "sql_id": "115224788",
+    "course_name": "造形與構成",
+    "english_course_name": "否",
+    "credits": "Form and Construction Design",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "郭文昌"
+    ],
+    "class_time": [
+        {
+            "day": "二",
+            "period": "10"
+        },
+        {
+            "day": "二",
+            "period": "11"
+        },
+        {
+            "day": "二",
+            "period": "12"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115224788",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115224788",
+    "departments": [
+        {
+            "college": "藝術學院::COLLEGE OF THE ARTS",
+            "department": "藝術創意產業學系::DEPARTMENT OF ARTS AND CREATIVE INDUSTRIES"
+        }
+    ]
+}

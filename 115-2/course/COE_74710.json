@@ -1,0 +1,36 @@
+{
+    "course_id": "COE_74710",
+    "sql_id": "115289587",
+    "course_name": "運動管理學研究",
+    "english_course_name": "否",
+    "credits": "Seminars in Sport Management",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "尚憶薇"
+    ],
+    "class_time": [
+        {
+            "day": "一",
+            "period": "4"
+        },
+        {
+            "day": "一",
+            "period": "5"
+        },
+        {
+            "day": "一",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115289587",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115289587",
+    "departments": [
+        {
+            "college": "花師教育學院::HUA-SHIH COLLEGE OF EDUCATION",
+            "department": "教育與潛能開發學系::DEPARTMENT OF EDUCATION AND HUMAN POTENTIALS DEVELOPMENT"
+        }
+    ]
+}

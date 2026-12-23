@@ -1,0 +1,36 @@
+{
+    "course_id": "TCLCM0360",
+    "sql_id": "115288084",
+    "course_name": "中華文化與經典導讀",
+    "english_course_name": "否",
+    "credits": "Chinese Culture and Readings from the Classics",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "何寶璋"
+    ],
+    "class_time": [
+        {
+            "day": "三",
+            "period": "4"
+        },
+        {
+            "day": "三",
+            "period": "5"
+        },
+        {
+            "day": "三",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115288084",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115288084",
+    "departments": [
+        {
+            "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES",
+            "department": "人文社會科學學院華語文教學暨書法國際碩士班::INTERNATIONAL MASTER PROGRAM OF TEACHING CHINESE AND CALLIGRAPHY"
+        }
+    ]
+}

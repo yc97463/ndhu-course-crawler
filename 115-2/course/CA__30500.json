@@ -1,0 +1,36 @@
+{
+    "course_id": "CA__30500",
+    "sql_id": "115213873",
+    "course_name": "當代藝術思潮",
+    "english_course_name": "否",
+    "credits": "Contemporary Thoughts in Arts",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "顏彗如"
+    ],
+    "class_time": [
+        {
+            "day": "二",
+            "period": "10"
+        },
+        {
+            "day": "二",
+            "period": "11"
+        },
+        {
+            "day": "二",
+            "period": "12"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115213873",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115213873",
+    "departments": [
+        {
+            "college": "藝術學院::COLLEGE OF THE ARTS",
+            "department": "藝術學院學士班::BACHELOR"
+        }
+    ]
+}

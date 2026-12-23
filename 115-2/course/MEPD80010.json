@@ -1,0 +1,36 @@
+{
+    "course_id": "MEPD80010",
+    "sql_id": "115234733",
+    "course_name": "環境與教育",
+    "english_course_name": "是",
+    "credits": "Environment and Education",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "張瀠之"
+    ],
+    "class_time": [
+        {
+            "day": "二",
+            "period": "8"
+        },
+        {
+            "day": "二",
+            "period": "9"
+        },
+        {
+            "day": "二",
+            "period": "10"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115234733",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115234733",
+    "departments": [
+        {
+            "college": "花師教育學院::HUA-SHIH COLLEGE OF EDUCATION",
+            "department": "花師教育學院多元文化教育博士班::PH.D. PROGRAM OF MULTICULTURAL EDUCATION"
+        }
+    ]
+}

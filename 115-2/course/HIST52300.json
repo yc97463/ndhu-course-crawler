@@ -1,0 +1,28 @@
+{
+    "course_id": "HIST52300",
+    "sql_id": "115222281",
+    "course_name": "田野考古學專題(一)",
+    "english_course_name": "否",
+    "credits": "Field Archaeology (I)",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "金蕙涵"
+    ],
+    "class_time": [
+        {
+            "day": "寒",
+            "period": "假上課"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115222281",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115222281",
+    "departments": [
+        {
+            "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES",
+            "department": "歷史學系::DEPARTMENT OF HISTORY"
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "course_id": "EE__21100",
+    "sql_id": "115242394",
+    "course_name": "數位信號處理導論",
+    "english_course_name": "否",
+    "credits": "Introduction to Digital Signal Processing",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "陳俊全"
+    ],
+    "class_time": [
+        {
+            "day": "三",
+            "period": "4"
+        },
+        {
+            "day": "三",
+            "period": "5"
+        },
+        {
+            "day": "三",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115242394",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115242394",
+    "departments": [
+        {
+            "college": "理工學院::COLLEGE OF SCIENCE AND ENGINEERING",
+            "department": "電機工程學系::DEPARTMENT OF ELECTRICAL ENGINEERING"
+        }
+    ]
+}

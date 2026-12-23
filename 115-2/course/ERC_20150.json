@@ -1,0 +1,36 @@
+{
+    "course_id": "ERC_20150",
+    "sql_id": "115238875",
+    "course_name": "情緒與文化展演",
+    "english_course_name": "否",
+    "credits": "Studies on Affect and Cultural Performance",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "李宜澤"
+    ],
+    "class_time": [
+        {
+            "day": "三",
+            "period": "9"
+        },
+        {
+            "day": "三",
+            "period": "10"
+        },
+        {
+            "day": "三",
+            "period": "11"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115238875",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115238875",
+    "departments": [
+        {
+            "college": "原住民民族學院::COLLEGE OF INDIGENOUS STUDIES",
+            "department": "族群關係與文化學系::DEPARTMENT OF ETHNIC RELATIONS AND CULTURES"
+        }
+    ]
+}

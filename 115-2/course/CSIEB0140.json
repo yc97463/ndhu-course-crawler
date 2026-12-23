@@ -1,0 +1,36 @@
+{
+    "course_id": "CSIEB0140",
+    "sql_id": "115242232",
+    "course_name": "計算機組織與組合語言",
+    "english_course_name": "是",
+    "credits": "Computer Organization",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "黃粵丞"
+    ],
+    "class_time": [
+        {
+            "day": "二",
+            "period": "4"
+        },
+        {
+            "day": "二",
+            "period": "5"
+        },
+        {
+            "day": "二",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115242232",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115242232",
+    "departments": [
+        {
+            "college": "理工學院::COLLEGE OF SCIENCE AND ENGINEERING",
+            "department": "資訊工程學系::DEPARTMENT OF COMPUTER SCIENCE AND INFORMATION ENGINEERING"
+        }
+    ]
+}

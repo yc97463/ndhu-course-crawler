@@ -1,0 +1,36 @@
+{
+    "course_id": "ECE_51800",
+    "sql_id": "115206342",
+    "course_name": "東台灣文化與教養觀",
+    "english_course_name": "否",
+    "credits": "Perspectives on Culture and Rearing in Eastern Taiwan",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "張凱程"
+    ],
+    "class_time": [
+        {
+            "day": "四",
+            "period": "4"
+        },
+        {
+            "day": "四",
+            "period": "5"
+        },
+        {
+            "day": "四",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115206342",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115206342",
+    "departments": [
+        {
+            "college": "花師教育學院::HUA-SHIH COLLEGE OF EDUCATION",
+            "department": "幼兒教育學系::DEPARTMENT OF EARLY CHILDHOOD EDUCATION"
+        }
+    ]
+}

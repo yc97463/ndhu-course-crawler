@@ -1,0 +1,28 @@
+{
+    "course_id": "MUS_2025AB",
+    "sql_id": "115287745",
+    "course_name": "爵士鼓 (主修) (4)AB",
+    "english_course_name": "否",
+    "credits": "Drum Set (Major) (IV)",
+    "teacher": [
+        "1",
+        "1"
+    ],
+    "classroom": [
+        "林偉中"
+    ],
+    "class_time": [
+        {
+            "day": "二",
+            "period": "1"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115287745",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115287745",
+    "departments": [
+        {
+            "college": "藝術學院::COLLEGE OF THE ARTS",
+            "department": "音樂學系::DEPARTMENT OF MUSIC"
+        }
+    ]
+}

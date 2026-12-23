@@ -1,0 +1,36 @@
+{
+    "course_id": "ACI_30500",
+    "sql_id": "115248142",
+    "course_name": "藝創產業職涯發展",
+    "english_course_name": "否",
+    "credits": "Career Development in Art and Creative Industries",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "陳怡方"
+    ],
+    "class_time": [
+        {
+            "day": "五",
+            "period": "4"
+        },
+        {
+            "day": "五",
+            "period": "5"
+        },
+        {
+            "day": "五",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115248142",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115248142",
+    "departments": [
+        {
+            "college": "藝術學院::COLLEGE OF THE ARTS",
+            "department": "藝術創意產業學系::DEPARTMENT OF ARTS AND CREATIVE INDUSTRIES"
+        }
+    ]
+}

@@ -1,0 +1,28 @@
+{
+    "course_id": "MUS_29880",
+    "sql_id": "115216815",
+    "course_name": "爵士吉他 (主修) (3)",
+    "english_course_name": "否",
+    "credits": "Jazz Guitar (Major) (III)",
+    "teacher": [
+        "1",
+        "1"
+    ],
+    "classroom": [
+        "林華勁"
+    ],
+    "class_time": [
+        {
+            "day": "二",
+            "period": "1"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115216815",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115216815",
+    "departments": [
+        {
+            "college": "藝術學院::COLLEGE OF THE ARTS",
+            "department": "音樂學系::DEPARTMENT OF MUSIC"
+        }
+    ]
+}

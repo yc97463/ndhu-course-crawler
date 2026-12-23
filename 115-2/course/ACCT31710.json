@@ -1,0 +1,36 @@
+{
+    "course_id": "ACCT31710",
+    "sql_id": "115290369",
+    "course_name": "衍生性金融商品會計",
+    "english_course_name": "否",
+    "credits": "Accounting for Financial Instruments",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "許芙瑄"
+    ],
+    "class_time": [
+        {
+            "day": "一",
+            "period": "4"
+        },
+        {
+            "day": "一",
+            "period": "5"
+        },
+        {
+            "day": "一",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115290369",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115290369",
+    "departments": [
+        {
+            "college": "管理學院::COLLEGE OF MANAGEMENT",
+            "department": "會計學系::DEPARTMENT OF ACCOUNTING"
+        }
+    ]
+}

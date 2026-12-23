@@ -1,0 +1,37 @@
+{
+    "course_id": "CIS_11100",
+    "sql_id": "115241716",
+    "course_name": "學習方法與技巧",
+    "english_course_name": "否",
+    "credits": "Study Skills",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "葉秀燕",
+        "傅可恩"
+    ],
+    "class_time": [
+        {
+            "day": "五",
+            "period": "4"
+        },
+        {
+            "day": "五",
+            "period": "5"
+        },
+        {
+            "day": "五",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115241716",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115241716",
+    "departments": [
+        {
+            "college": "原住民民族學院::COLLEGE OF INDIGENOUS STUDIES",
+            "department": "族群關係與文化學系::DEPARTMENT OF ETHNIC RELATIONS AND CULTURES"
+        }
+    ]
+}

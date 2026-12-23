@@ -1,0 +1,36 @@
+{
+    "course_id": "CM__20000",
+    "sql_id": "115252232",
+    "course_name": "總體經濟與國際金融",
+    "english_course_name": "否",
+    "credits": "Macroeconomics and International Banking",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "王廷升"
+    ],
+    "class_time": [
+        {
+            "day": "五",
+            "period": "4"
+        },
+        {
+            "day": "五",
+            "period": "5"
+        },
+        {
+            "day": "五",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115252232",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115252232",
+    "departments": [
+        {
+            "college": "管理學院::COLLEGE OF MANAGEMENT",
+            "department": "管理學院學士班::BACHELOR"
+        }
+    ]
+}

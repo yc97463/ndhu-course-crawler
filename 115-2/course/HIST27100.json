@@ -1,0 +1,36 @@
+{
+    "course_id": "HIST27100",
+    "sql_id": "115210850",
+    "course_name": "中國史學史",
+    "english_course_name": "否",
+    "credits": "The History of Chinese Historiography",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "陳元朋"
+    ],
+    "class_time": [
+        {
+            "day": "五",
+            "period": "4"
+        },
+        {
+            "day": "五",
+            "period": "5"
+        },
+        {
+            "day": "五",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115210850",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115210850",
+    "departments": [
+        {
+            "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES",
+            "department": "歷史學系::DEPARTMENT OF HISTORY"
+        }
+    ]
+}

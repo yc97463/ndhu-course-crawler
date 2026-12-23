@@ -1,0 +1,36 @@
+{
+    "course_id": "ISAT50000",
+    "sql_id": "115286894",
+    "course_name": "特殊教育研究法",
+    "english_course_name": "否",
+    "credits": "Special Education Research Methods",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "王淑惠"
+    ],
+    "class_time": [
+        {
+            "day": "一",
+            "period": "4"
+        },
+        {
+            "day": "一",
+            "period": "5"
+        },
+        {
+            "day": "一",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115286894",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115286894",
+    "departments": [
+        {
+            "college": "花師教育學院::HUA-SHIH COLLEGE OF EDUCATION",
+            "department": "特殊教育學系::DEPARTMENT OF SPECIAL EDUCATION"
+        }
+    ]
+}

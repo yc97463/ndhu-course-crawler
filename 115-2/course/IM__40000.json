@@ -1,0 +1,36 @@
+{
+    "course_id": "IM__40000",
+    "sql_id": "115224206",
+    "course_name": "電子商務",
+    "english_course_name": "否",
+    "credits": "Electronic Commerce",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "陳光和"
+    ],
+    "class_time": [
+        {
+            "day": "三",
+            "period": "9"
+        },
+        {
+            "day": "三",
+            "period": "10"
+        },
+        {
+            "day": "三",
+            "period": "11"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115224206",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115224206",
+    "departments": [
+        {
+            "college": "管理學院::COLLEGE OF MANAGEMENT",
+            "department": "資訊管理學系::DEPARTMENT OF INFORMATION MANAGEMENT"
+        }
+    ]
+}

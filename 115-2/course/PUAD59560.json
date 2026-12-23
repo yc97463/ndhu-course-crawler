@@ -1,0 +1,36 @@
+{
+    "course_id": "PUAD59560",
+    "sql_id": "115264758",
+    "course_name": "全球化與歐洲統合專題",
+    "english_course_name": "否",
+    "credits": "Globalization and the EU Integration",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "朱景鵬"
+    ],
+    "class_time": [
+        {
+            "day": "五",
+            "period": "8"
+        },
+        {
+            "day": "五",
+            "period": "9"
+        },
+        {
+            "day": "五",
+            "period": "10"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115264758",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115264758",
+    "departments": [
+        {
+            "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES",
+            "department": "公共行政學系::DEPARTMENT OF PUBLIC ADMINISTRATION"
+        }
+    ]
+}

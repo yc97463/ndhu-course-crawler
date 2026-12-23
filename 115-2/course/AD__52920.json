@@ -1,0 +1,36 @@
+{
+    "course_id": "AD__52920",
+    "sql_id": "115209213",
+    "course_name": "繪畫創作研究(三)",
+    "english_course_name": "否",
+    "credits": "Study of Painting Studio III",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "湯運添"
+    ],
+    "class_time": [
+        {
+            "day": "三",
+            "period": "4"
+        },
+        {
+            "day": "三",
+            "period": "5"
+        },
+        {
+            "day": "三",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115209213",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115209213",
+    "departments": [
+        {
+            "college": "藝術學院::COLLEGE OF THE ARTS",
+            "department": "藝術與設計學系::DEPARTMENT OF ARTS AND DESIGN"
+        }
+    ]
+}

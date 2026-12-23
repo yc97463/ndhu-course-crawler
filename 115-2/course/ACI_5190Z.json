@@ -1,0 +1,36 @@
+{
+    "course_id": "ACI_5190Z",
+    "sql_id": "115258271",
+    "course_name": "多元文化與創意開發",
+    "english_course_name": "否",
+    "credits": "Cultural diversity and creativity",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "郭令權"
+    ],
+    "class_time": [
+        {
+            "day": "六",
+            "period": "8"
+        },
+        {
+            "day": "六",
+            "period": "9"
+        },
+        {
+            "day": "六",
+            "period": "10"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115258271",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115258271",
+    "departments": [
+        {
+            "college": "藝術學院::COLLEGE OF THE ARTS",
+            "department": "藝術創意產業學系::DEPARTMENT OF ARTS AND CREATIVE INDUSTRIES"
+        }
+    ]
+}

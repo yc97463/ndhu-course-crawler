@@ -1,0 +1,36 @@
+{
+    "course_id": "CI__1030AB",
+    "sql_id": "115241953",
+    "course_name": "文化人類學AB",
+    "english_course_name": "否",
+    "credits": "Introduction to Cultural Anthropology",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "楊政賢"
+    ],
+    "class_time": [
+        {
+            "day": "二",
+            "period": "9"
+        },
+        {
+            "day": "二",
+            "period": "10"
+        },
+        {
+            "day": "二",
+            "period": "11"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115241953",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115241953",
+    "departments": [
+        {
+            "college": "原住民民族學院::COLLEGE OF INDIGENOUS STUDIES",
+            "department": "原住民民族學院學士班::BACHELOR"
+        }
+    ]
+}

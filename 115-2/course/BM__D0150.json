@@ -1,0 +1,37 @@
+{
+    "course_id": "BM__D0150",
+    "sql_id": "115256044",
+    "course_name": "行銷研究",
+    "english_course_name": "是",
+    "credits": "Seminar in Marketing Research",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "廖苡全",
+        "巫喜瑞"
+    ],
+    "class_time": [
+        {
+            "day": "三",
+            "period": "9"
+        },
+        {
+            "day": "三",
+            "period": "10"
+        },
+        {
+            "day": "三",
+            "period": "11"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115256044",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115256044",
+    "departments": [
+        {
+            "college": "管理學院::COLLEGE OF MANAGEMENT",
+            "department": "企業管理學系::DEPARTMENT OF BUSINESS ADMINISTRATION"
+        }
+    ]
+}

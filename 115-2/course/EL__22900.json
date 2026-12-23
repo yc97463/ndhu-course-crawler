@@ -1,0 +1,36 @@
+{
+    "course_id": "EL__22900",
+    "sql_id": "115265817",
+    "course_name": "兒童文學",
+    "english_course_name": "否",
+    "credits": "Children's Literature",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "蔡淑芬"
+    ],
+    "class_time": [
+        {
+            "day": "二",
+            "period": "9"
+        },
+        {
+            "day": "二",
+            "period": "10"
+        },
+        {
+            "day": "二",
+            "period": "11"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115265817",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115265817",
+    "departments": [
+        {
+            "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES",
+            "department": "英美語文學系::DEPARTMENT OF ENGLISH"
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "course_id": "PE__54910",
+    "sql_id": "115267688",
+    "course_name": "運動人文社會科學方法論",
+    "english_course_name": "否",
+    "credits": "Methodology of Humanities and Social Sciences of Sports",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "邱建章"
+    ],
+    "class_time": [
+        {
+            "day": "三",
+            "period": "9"
+        },
+        {
+            "day": "三",
+            "period": "10"
+        },
+        {
+            "day": "三",
+            "period": "11"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115267688",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115267688",
+    "departments": [
+        {
+            "college": "花師教育學院::HUA-SHIH COLLEGE OF EDUCATION",
+            "department": "體育與運動科學系::DEPARTMENT OF PHYSICAL EDUCATION AND KINESIOLOGY"
+        }
+    ]
+}

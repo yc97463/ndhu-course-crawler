@@ -1,0 +1,36 @@
+{
+    "course_id": "LCI_36010",
+    "sql_id": "115278736",
+    "course_name": "傳播與文化創意產業",
+    "english_course_name": "否",
+    "credits": "Communication and Cultural Creative",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "孫嘉穗"
+    ],
+    "class_time": [
+        {
+            "day": "二",
+            "period": "4"
+        },
+        {
+            "day": "二",
+            "period": "5"
+        },
+        {
+            "day": "二",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115278736",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115278736",
+    "departments": [
+        {
+            "college": "原住民民族學院::COLLEGE OF INDIGENOUS STUDIES",
+            "department": "民族語言與傳播學系::DEPARTMENT OF INDIGENOUS LANGUAGES AND COMMUNICATION"
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "course_id": "EC__73500",
+    "sql_id": "115266873",
+    "course_name": "國際金融學(一)",
+    "english_course_name": "是",
+    "credits": "International Finance（I）",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "王友利"
+    ],
+    "class_time": [
+        {
+            "day": "二",
+            "period": "9"
+        },
+        {
+            "day": "二",
+            "period": "10"
+        },
+        {
+            "day": "二",
+            "period": "11"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115266873",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115266873",
+    "departments": [
+        {
+            "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES",
+            "department": "經濟學系::DEPARTMENT OF ECONOMICS"
+        }
+    ]
+}

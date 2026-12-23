@@ -1,0 +1,36 @@
+{
+    "course_id": "TRLS10810",
+    "sql_id": "115281548",
+    "course_name": "戶外教育",
+    "english_course_name": "否",
+    "credits": "Outdoor Education",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "陳上迪"
+    ],
+    "class_time": [
+        {
+            "day": "二",
+            "period": "4"
+        },
+        {
+            "day": "二",
+            "period": "5"
+        },
+        {
+            "day": "二",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115281548",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115281548",
+    "departments": [
+        {
+            "college": "管理學院::COLLEGE OF MANAGEMENT",
+            "department": "觀光暨休閒遊憩學系::DEPARTMENT OF TOURISM, RECREATION AND LEISURE STUDIES"
+        }
+    ]
+}

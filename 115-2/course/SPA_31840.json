@@ -1,0 +1,36 @@
+{
+    "course_id": "SPA_31840",
+    "sql_id": "115274125",
+    "course_name": "產業社會學",
+    "english_course_name": "否",
+    "credits": "Industrial Sociology",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "蔡侑霖"
+    ],
+    "class_time": [
+        {
+            "day": "二",
+            "period": "9"
+        },
+        {
+            "day": "二",
+            "period": "10"
+        },
+        {
+            "day": "二",
+            "period": "11"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115274125",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115274125",
+    "departments": [
+        {
+            "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES",
+            "department": "社會學系::DEPARTMENT OF SOCIOLOGY"
+        }
+    ]
+}

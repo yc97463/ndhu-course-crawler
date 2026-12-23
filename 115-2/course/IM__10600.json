@@ -1,0 +1,36 @@
+{
+    "course_id": "IM__10600",
+    "sql_id": "115258522",
+    "course_name": "管理資訊系統",
+    "english_course_name": "否",
+    "credits": "Management Information Systems",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "許芳銘"
+    ],
+    "class_time": [
+        {
+            "day": "五",
+            "period": "4"
+        },
+        {
+            "day": "五",
+            "period": "5"
+        },
+        {
+            "day": "五",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115258522",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115258522",
+    "departments": [
+        {
+            "college": "管理學院::COLLEGE OF MANAGEMENT",
+            "department": "資訊管理學系::DEPARTMENT OF INFORMATION MANAGEMENT"
+        }
+    ]
+}

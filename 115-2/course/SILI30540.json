@@ -1,0 +1,36 @@
+{
+    "course_id": "SILI30540",
+    "sql_id": "115223748",
+    "course_name": "文學與藝術思潮",
+    "english_course_name": "否",
+    "credits": "Literature and Aesthetics",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "魏貽君"
+    ],
+    "class_time": [
+        {
+            "day": "三",
+            "period": "9"
+        },
+        {
+            "day": "三",
+            "period": "10"
+        },
+        {
+            "day": "三",
+            "period": "11"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115223748",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115223748",
+    "departments": [
+        {
+            "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES",
+            "department": "華文文學與創作學系::DEPARTMENT OF SINOPHONE LITERATURES AND CREATIVE WRITING"
+        }
+    ]
+}
