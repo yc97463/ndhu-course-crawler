@@ -191,6 +191,22 @@
         "offering_department": "理工學院學士班::BACHELOR",
         "college": "理工學院::COLLEGE OF SCIENCE AND ENGINEERING"
     },
+    "TCAI10010": {
+        "campus": "壽豐校區",
+        "department": "學二",
+        "course_id": "TCAI10010",
+        "sql_id": "115221743",
+        "course_name": "人工智慧倫理",
+        "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115221743",
+        "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115221743",
+        "class_time": "/三9/三10/三11",
+        "english_course_name": "否",
+        "credits": "AI Ethics",
+        "teacher": "3/3",
+        "classroom": "/陳文盛/東海大學甘偵蓉教授",
+        "offering_department": "理工學院學士班::BACHELOR",
+        "college": "理工學院::COLLEGE OF SCIENCE AND ENGINEERING"
+    },
     "EE__3350AB": {
         "campus": "壽豐校區",
         "department": "學三",
@@ -9791,6 +9807,22 @@
         "offering_department": "材料科學與工程學系::DEPARTMENT OF MATERIALS SCIENCE AND ENGINEERING",
         "college": "理工學院::COLLEGE OF SCIENCE AND ENGINEERING"
     },
+    "MS__41180": {
+        "campus": "壽豐校區",
+        "department": "學四",
+        "course_id": "MS__41180",
+        "sql_id": "115208162",
+        "course_name": "企業實習",
+        "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115208162",
+        "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115208162",
+        "class_time": "/五4/五5/五6/五8/五9/五10",
+        "english_course_name": "否",
+        "credits": "Field Practice",
+        "teacher": "3/3",
+        "classroom": "/沈祐民",
+        "offering_department": "材料科學與工程學系::DEPARTMENT OF MATERIALS SCIENCE AND ENGINEERING",
+        "college": "理工學院::COLLEGE OF SCIENCE AND ENGINEERING"
+    },
     "CLC_6232AK": {
         "campus": "壽豐校區",
         "department": "校核心",
@@ -13291,6 +13323,22 @@
         "english_course_name": "否",
         "credits": "Frontiers in biomedical science",
         "teacher": "1/2",
+        "classroom": "/黃靖惠",
+        "offering_department": "生化暨分子醫學科學系::DEPARTMENT OF BIOCHEMISTRY AND MOLECULAR MEDICINE",
+        "college": "理工學院::COLLEGE OF SCIENCE AND ENGINEERING"
+    },
+    "BMM_33610": {
+        "campus": "壽豐校區",
+        "department": "學四",
+        "course_id": "BMM_33610",
+        "sql_id": "115215464",
+        "course_name": "醫學新知導論",
+        "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115215464",
+        "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115215464",
+        "class_time": "/三9/三10/三11",
+        "english_course_name": "否",
+        "credits": "Introduction to Medical Innovations",
+        "teacher": "3/3",
         "classroom": "/黃靖惠",
         "offering_department": "生化暨分子醫學科學系::DEPARTMENT OF BIOCHEMISTRY AND MOLECULAR MEDICINE",
         "college": "理工學院::COLLEGE OF SCIENCE AND ENGINEERING"
@@ -19692,6 +19740,22 @@
         "credits": "Database Management",
         "teacher": "3/3",
         "classroom": "/侯佳利",
+        "offering_department": "資訊管理學系::DEPARTMENT OF INFORMATION MANAGEMENT",
+        "college": "管理學院::COLLEGE OF MANAGEMENT"
+    },
+    "IM__21100": {
+        "campus": "壽豐校區",
+        "department": "學二",
+        "course_id": "IM__21100",
+        "sql_id": "115231096",
+        "course_name": "演算法",
+        "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115231096",
+        "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115231096",
+        "class_time": "/五9/五10/五11",
+        "english_course_name": "否",
+        "credits": "Algorithm Design and Analysis",
+        "teacher": "3/3",
+        "classroom": "/林勁甫",
         "offering_department": "資訊管理學系::DEPARTMENT OF INFORMATION MANAGEMENT",
         "college": "管理學院::COLLEGE OF MANAGEMENT"
     },
@@ -32863,6 +32927,22 @@
         "offering_department": "體育課程::Physical education courses",
         "college": "校核心課程::University Core Curriculum"
     },
+    "NRD_70700": {
+        "campus": "壽豐校區",
+        "department": "博士",
+        "course_id": "NRD_70700",
+        "sql_id": "115245089",
+        "course_name": "自然資源與環境研究特論",
+        "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115245089",
+        "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115245089",
+        "class_time": "/二9/二10/二11",
+        "english_course_name": "否",
+        "credits": "Advanced Research on Natural Resources and Environment",
+        "teacher": "3/3",
+        "classroom": "/戴興盛",
+        "offering_department": "自然資源與環境學系::DEPARTMENT OF NATURAL RESOURCES AND ENVIRONMENTAL STUDIES",
+        "college": "環境暨海洋學院::COLLEGE OF ENVIRONMENTAL STUDIES AND OCEANOGRAPHY"
+    },
     "NRES70410": {
         "campus": "壽豐校區",
         "department": "博士",
@@ -33615,6 +33695,22 @@
         "offering_department": "自然資源與環境學系::DEPARTMENT OF NATURAL RESOURCES AND ENVIRONMENTAL STUDIES",
         "college": "環境暨海洋學院::COLLEGE OF ENVIRONMENTAL STUDIES AND OCEANOGRAPHY"
     },
+    "NRES54400": {
+        "campus": "壽豐校區",
+        "department": "碩士",
+        "course_id": "NRES54400",
+        "sql_id": "115291481",
+        "course_name": "淨零碳排",
+        "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115291481",
+        "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115291481",
+        "class_time": "/一11/三4/三5",
+        "english_course_name": "否",
+        "credits": "Net Zero Emissions",
+        "teacher": "3/3",
+        "classroom": "/洪耀明",
+        "offering_department": "自然資源與環境學系::DEPARTMENT OF NATURAL RESOURCES AND ENVIRONMENTAL STUDIES",
+        "college": "環境暨海洋學院::COLLEGE OF ENVIRONMENTAL STUDIES AND OCEANOGRAPHY"
+    },
     "NRES54600": {
         "campus": "壽豐校區",
         "department": "碩士",
@@ -33964,6 +34060,22 @@
         "credits": "Independent Study (II)",
         "teacher": "1/1",
         "classroom": "/吳海音",
+        "offering_department": "自然資源與環境學系::DEPARTMENT OF NATURAL RESOURCES AND ENVIRONMENTAL STUDIES",
+        "college": "環境暨海洋學院::COLLEGE OF ENVIRONMENTAL STUDIES AND OCEANOGRAPHY"
+    },
+    "NRES30320": {
+        "campus": "其它",
+        "department": "學四",
+        "course_id": "NRES30320",
+        "sql_id": "115201581",
+        "course_name": "生態學專題研究",
+        "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115201581",
+        "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115201581",
+        "class_time": "/與教師另行約定",
+        "english_course_name": "否",
+        "credits": "Independent Study on Ecology",
+        "teacher": "1/1",
+        "classroom": "/待聘",
         "offering_department": "自然資源與環境學系::DEPARTMENT OF NATURAL RESOURCES AND ENVIRONMENTAL STUDIES",
         "college": "環境暨海洋學院::COLLEGE OF ENVIRONMENTAL STUDIES AND OCEANOGRAPHY"
     },
