@@ -1,0 +1,36 @@
+{
+    "course_id": "TCAI50120",
+    "sql_id": "115288108",
+    "course_name": "生成式AI應用系統與工程",
+    "english_course_name": "否",
+    "credits": "Generative AI Application Systems and Engineering",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "成功大學莊坤達"
+    ],
+    "class_time": [
+        {
+            "day": "三",
+            "period": "9"
+        },
+        {
+            "day": "三",
+            "period": "10"
+        },
+        {
+            "day": "三",
+            "period": "11"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115288108",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115288108",
+    "departments": [
+        {
+            "college": "洄瀾學院::COLLEGE OF HUILAN",
+            "department": "洄瀾學院碩士班::MASTER"
+        }
+    ]
+}

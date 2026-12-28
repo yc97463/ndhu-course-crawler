@@ -41919,6 +41919,22 @@
         "offering_department": "教育與潛能開發學系::DEPARTMENT OF EDUCATION AND HUMAN POTENTIALS DEVELOPMENT",
         "college": "花師教育學院::HUA-SHIH COLLEGE OF EDUCATION"
     },
+    "COE_7415AD": {
+        "campus": "壽豐校區",
+        "department": "博士",
+        "course_id": "COE_7415AD",
+        "sql_id": "115257533",
+        "course_name": "引導研究(二)AD",
+        "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115257533",
+        "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115257533",
+        "class_time": "/五3",
+        "english_course_name": "否",
+        "credits": "Directed Individual Study (Ⅱ)",
+        "teacher": "1/1",
+        "classroom": "/張明麗",
+        "offering_department": "教育與潛能開發學系::DEPARTMENT OF EDUCATION AND HUMAN POTENTIALS DEVELOPMENT",
+        "college": "花師教育學院::HUA-SHIH COLLEGE OF EDUCATION"
+    },
     "COE_7417AA": {
         "campus": "壽豐校區",
         "department": "博士",
@@ -42011,7 +42027,7 @@
         "english_course_name": "否",
         "credits": "Dissertation Guidance",
         "teacher": "1/1",
-        "classroom": "/劉佩雲/陳世文",
+        "classroom": "/劉明洲/陳世文",
         "offering_department": "教育與潛能開發學系::DEPARTMENT OF EDUCATION AND HUMAN POTENTIALS DEVELOPMENT",
         "college": "花師教育學院::HUA-SHIH COLLEGE OF EDUCATION"
     },
@@ -43147,7 +43163,7 @@
         "english_course_name": "否",
         "credits": "Thesis Guidance",
         "teacher": "2/2",
-        "classroom": "/李明憲/李崗/李眞文/林意雪/張德勝/劉佩雲/劉明洲/謝顥音",
+        "classroom": "/李明憲/李崗/李眞文/林意雪/張德勝/劉明洲/謝顥音",
         "offering_department": "教育與潛能開發學系::DEPARTMENT OF EDUCATION AND HUMAN POTENTIALS DEVELOPMENT",
         "college": "花師教育學院::HUA-SHIH COLLEGE OF EDUCATION"
     },
@@ -43163,7 +43179,7 @@
         "english_course_name": "否",
         "credits": "Directed Individual Study",
         "teacher": "1/1",
-        "classroom": "/李明憲/李崗/李眞文/林意雪/高台茜/高金成/張毓仁/張德勝/劉明洲/劉唯玉/鄧善娟",
+        "classroom": "/李明憲/李崗/李眞文/林意雪/高台茜/高金成/張毓仁/張德勝/劉明洲/劉唯玉/鄧善娟/嚴愛群",
         "offering_department": "教育與潛能開發學系::DEPARTMENT OF EDUCATION AND HUMAN POTENTIALS DEVELOPMENT",
         "college": "花師教育學院::HUA-SHIH COLLEGE OF EDUCATION"
     },
@@ -47182,6 +47198,38 @@
         "classroom": "/日宏煜/張希文 Lenglengman Rovaniyaw",
         "offering_department": "民族發展與社會工作學系::DEPARTMENT OF INDIGENOUS DEVELOPMENT AND SOCIAL WORK",
         "college": "原住民民族學院::COLLEGE OF INDIGENOUS STUDIES"
+    },
+    "TCAI10020": {
+        "campus": "壽豐校區",
+        "department": "學二",
+        "course_id": "TCAI10020",
+        "sql_id": "115210073",
+        "course_name": "機率與統計",
+        "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115210073",
+        "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115210073",
+        "class_time": "/四9/四10/四11/四15/四16",
+        "english_course_name": "否",
+        "credits": "Probability and Statistics",
+        "teacher": "3/3",
+        "classroom": "/臺灣大學謝舒凱",
+        "offering_department": "洄瀾學院學士班::BACHELOR",
+        "college": "洄瀾學院::COLLEGE OF HUILAN"
+    },
+    "TCAI50120": {
+        "campus": "壽豐校區",
+        "department": "碩士",
+        "course_id": "TCAI50120",
+        "sql_id": "115288108",
+        "course_name": "生成式AI應用系統與工程",
+        "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115288108",
+        "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115288108",
+        "class_time": "/三9/三10/三11",
+        "english_course_name": "否",
+        "credits": "Generative AI Application Systems and Engineering",
+        "teacher": "3/3",
+        "classroom": "/成功大學莊坤達",
+        "offering_department": "洄瀾學院碩士班::MASTER",
+        "college": "洄瀾學院::COLLEGE OF HUILAN"
     },
     "CLC_6232AP": {
         "campus": "壽豐校區",
