@@ -159,6 +159,22 @@
         "offering_department": "電機工程學系::DEPARTMENT OF ELECTRICAL ENGINEERING",
         "college": "理工學院::COLLEGE OF SCIENCE AND ENGINEERING"
     },
+    "EE__3369AB": {
+        "campus": "壽豐校區",
+        "department": "學二",
+        "course_id": "EE__3369AB",
+        "sql_id": "115257668",
+        "course_name": "智慧計算實驗AB",
+        "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115257668",
+        "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115257668",
+        "class_time": "/三13/三14/三15",
+        "english_course_name": "否",
+        "credits": "Computational Intelligence Laboratory",
+        "teacher": "1/0:3",
+        "classroom": "/陳震宇",
+        "offering_department": "電機工程學系::DEPARTMENT OF ELECTRICAL ENGINEERING",
+        "college": "理工學院::COLLEGE OF SCIENCE AND ENGINEERING"
+    },
     "SE__10300": {
         "campus": "壽豐校區",
         "department": "學二",
@@ -11547,6 +11563,22 @@
         "english_course_name": "否",
         "credits": "Introduction to Algorithms",
         "teacher": "3/3",
+        "classroom": "/陳震宇",
+        "offering_department": "電機工程學系::DEPARTMENT OF ELECTRICAL ENGINEERING",
+        "college": "理工學院::COLLEGE OF SCIENCE AND ENGINEERING"
+    },
+    "EE__3369AA": {
+        "campus": "壽豐校區",
+        "department": "學二",
+        "course_id": "EE__3369AA",
+        "sql_id": "115271059",
+        "course_name": "智慧計算實驗AA",
+        "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115271059",
+        "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115271059",
+        "class_time": "/三13/三14/三15",
+        "english_course_name": "否",
+        "credits": "Computational Intelligence Laboratory",
+        "teacher": "1/0:3",
         "classroom": "/陳震宇",
         "offering_department": "電機工程學系::DEPARTMENT OF ELECTRICAL ENGINEERING",
         "college": "理工學院::COLLEGE OF SCIENCE AND ENGINEERING"
@@ -39311,6 +39343,22 @@
         "offering_department": "花師教育學院多元文化教育碩士班::MASTER PROGRAM OF MULTICULTURAL EDUCATION",
         "college": "花師教育學院::HUA-SHIH COLLEGE OF EDUCATION"
     },
+    "MEMA5300AE": {
+        "campus": "其它",
+        "department": "碩士",
+        "course_id": "MEMA5300AE",
+        "sql_id": "115267725",
+        "course_name": "論文研究AE",
+        "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115267725",
+        "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115267725",
+        "class_time": "/與教師另行約定",
+        "english_course_name": "否",
+        "credits": "Dissertation Seminar",
+        "teacher": "1/1",
+        "classroom": "/Sifo Lakaw",
+        "offering_department": "花師教育學院多元文化教育碩士班::MASTER PROGRAM OF MULTICULTURAL EDUCATION",
+        "college": "花師教育學院::HUA-SHIH COLLEGE OF EDUCATION"
+    },
     "MEMA50000": {
         "campus": "壽豐校區",
         "department": "碩士",
@@ -47213,6 +47261,22 @@
         "teacher": "3/3",
         "classroom": "/臺灣大學謝舒凱",
         "offering_department": "洄瀾學院學士班::BACHELOR",
+        "college": "洄瀾學院::COLLEGE OF HUILAN"
+    },
+    "TCAI50110": {
+        "campus": "壽豐校區",
+        "department": "碩士",
+        "course_id": "TCAI50110",
+        "sql_id": "115235134",
+        "course_name": "大型語言模型與資訊安全系統",
+        "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115235134",
+        "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115235134",
+        "class_time": "/一4/一5/一6",
+        "english_course_name": "是",
+        "credits": "Applying Large Language Models in Cybersecurity Systems",
+        "teacher": "3/3",
+        "classroom": "/臺灣科技大學林俊叡教授",
+        "offering_department": "洄瀾學院碩士班::MASTER",
         "college": "洄瀾學院::COLLEGE OF HUILAN"
     },
     "TCAI50120": {

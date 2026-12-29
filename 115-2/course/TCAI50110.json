@@ -1,0 +1,36 @@
+{
+    "course_id": "TCAI50110",
+    "sql_id": "115235134",
+    "course_name": "大型語言模型與資訊安全系統",
+    "english_course_name": "是",
+    "credits": "Applying Large Language Models in Cybersecurity Systems",
+    "teacher": [
+        "3",
+        "3"
+    ],
+    "classroom": [
+        "臺灣科技大學林俊叡教授"
+    ],
+    "class_time": [
+        {
+            "day": "一",
+            "period": "4"
+        },
+        {
+            "day": "一",
+            "period": "5"
+        },
+        {
+            "day": "一",
+            "period": "6"
+        }
+    ],
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115235134",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115235134",
+    "departments": [
+        {
+            "college": "洄瀾學院::COLLEGE OF HUILAN",
+            "department": "洄瀾學院碩士班::MASTER"
+        }
+    ]
+}
