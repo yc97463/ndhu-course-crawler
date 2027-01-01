@@ -1,9 +1,9 @@
 {
-    "course_id": "TS__31040",
-    "sql_id": "115233948",
-    "course_name": "地圖、社會與技術",
+    "course_id": "TS__51100",
+    "sql_id": "115228479",
+    "course_name": "臺灣文化專題（一）",
     "english_course_name": "否",
-    "credits": "Mapping, Society, and Technology",
+    "credits": "Topic on Taiwanese Cultures I",
     "teacher": [
         "3",
         "3"
@@ -25,8 +25,8 @@
             "period": "11"
         }
     ],
-    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115233948",
-    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115233948",
+    "syllabus_link": "https://sys.ndhu.edu.tw/AA/CLASS/SOutLine/OutLineForm.aspx?rid=115228479",
+    "teaching_plan_link": "https://sys.ndhu.edu.tw/AA/CLASS/TeacherSubj/prt_tplan.aspx?no=115228479",
     "departments": [
         {
             "college": "人文社會科學學院::COLLEGE OF HUMANITIES AND SOCIAL SCIENCES",
